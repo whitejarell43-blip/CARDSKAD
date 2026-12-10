@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="CARDSKAD - Achetez vos cartes cadeaux numériques PlayStation, Apple, Roblox, Xbox et Steam au Gabon.">
+
+    <meta name="theme-color" content="#09090D">
+
+    <title>CARDSKAD | Boutique de cartes cadeaux numériques</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script src="js/app.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo" aria-label="CARDSKAD - Accueil">
+                CARD<span>SKAD</span><span class="logo-dot">.</span>
+            </a>
+
+            <nav class="nav-links" id="primary-navigation" aria-label="Navigation principale">
+
+                <a href="index.html" class="active">Accueil</a>
+
+                <a href="shop.html">Boutique</a>
+
+                <a href="#categories">Catégories</a>
+
+                <a href="#contact">Contact</a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <a href="checkout.html" class="cart-button" aria-label="Voir le panier">
+
+                    <span aria-hidden="true">🛒</span>
+
+                    <span>Panier</span>
+
+                    <span class="cart-count" id="cart-count">0</span>
+
+                </a>
+
+                <button
+                    type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Ouvrir le menu"
+                    aria-controls="primary-navigation"
+                    aria-expanded="false">
+
+                    <span aria-hidden="true">☰</span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN -->
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-glow" aria-hidden="true"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <div class="hero-badge">
+
+                        <span class="status-dot" aria-hidden="true"></span>
+
+                        VOTRE BOUTIQUE DIGITALE
+
+                    </div>
+
+                    <h1>
+
+                        Vos cartes cadeaux.
+
+                        <span>Votre univers.</span>
+
+                        Sans limites.
+
+                    </h1>
+
+                    <p>
+
+                        Retrouvez vos cartes cadeaux préférées au même endroit.
+
+                        PlayStation, Apple, Roblox, Xbox et bien plus encore.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="shop.html" class="btn-primary">
+
+                            Découvrir la boutique
+
+                            <span aria-hidden="true">→</span>
+
+                        </a>
+
+                        <a href="#categories" class="btn-secondary">
+
+                            Explorer les catégories
+
+                        </a>
+
+                    </div>
+
+                    <div class="hero-stats">
+
+                        <div>
+
+                            <strong>100%</strong>
+
+                            <span>Digital</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>24/7</strong>
+
+                            <span>Commandes en ligne</span>
+
+                        </div>
+
+                        <div>
+
+                            <strong>FCFA</strong>
+
+                            <span>Prix affichés</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- VISUAL HERO -->
+
+                <div class="hero-visual" aria-hidden="true">
+
+                    <div class="floating-card card-psn">
+
+                        <div class="card-icon">🎮</div>
+
+                        <div>
+
+                            <strong>PLAYSTATION</strong>
+
+                            <span>Play your world</span>
+
+                        </div>
+
+                        <div class="card-value">50 €</div>
+
+                    </div>
+
+
+                    <div class="floating-card card-apple">
+
+                        <div class="card-icon">🍎</div>
+
+                        <div>
+
+                            <strong>APPLE GIFT CARD</strong>
+
+                            <span>Unlimited possibilities</span>
+
+                        </div>
+
+                        <div class="card-value">25 €</div>
+
+                    </div>
+
+
+                    <div class="floating-card card-roblox">
+
+                        <div class="card-icon">🟦</div>
+
+                        <div>
+
+                            <strong>ROBLOX</strong>
+
+                            <span>Create your universe</span>
+
+                        </div>
+
+                        <div class="card-value">20 €</div>
+
+                    </div>
+
+
+                    <div class="hero-center">
+
+                        <div class="hero-center-logo">
+
+                            C<span>K</span>
+
+                        </div>
+
+                        <span>CARDSKAD</span>
+
+                        <small>DIGITAL STORE</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+
+        <section class="categories section" id="categories">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">EXPLOREZ NOTRE UNIVERS</span>
+
+                        <h2>Nos catégories</h2>
+
+                        <p>Tout ce que vous recherchez, au même endroit.</p>
+
+                    </div>
+
+                    <a href="shop.html" class="view-all">
+
+                        Voir toute la boutique →
+
+                    </a>
+
+                </div>
+
+
+                <div class="category-grid">
+
+                    <a href="shop.html?category=playstation" class="category-card">
+
+                        <div class="category-icon ps-icon" aria-hidden="true">🎮</div>
+
+                        <h3>PlayStation</h3>
+
+                        <span>Cartes PSN</span>
+
+                        <div class="category-arrow" aria-hidden="true">↗</div>
+
+                    </a>
+
+
+                    <a href="shop.html?category=apple" class="category-card">
+
+                        <div class="category-icon apple-icon" aria-hidden="true">🍎</div>
+
+                        <h3>Apple</h3>
+
+                        <span>Apple Gift Card</span>
+
+                        <div class="category-arrow" aria-hidden="true">↗</div>
+
+                    </a>
+
+
+                    <a href="shop.html?category=roblox" class="category-card">
+
+                        <div class="category-icon roblox-icon" aria-hidden="true">🟦</div>
+
+                        <h3>Roblox</h3>
+
+                        <span>Roblox Gift Card</span>
+
+                        <div class="category-arrow" aria-hidden="true">↗</div>
+
+                    </a>
+
+
+                    <a href="shop.html?category=xbox" class="category-card">
+
+                        <div class="category-icon xbox-icon" aria-hidden="true">🟢</div>
+
+                        <h3>Xbox</h3>
+
+                        <span>Xbox Gift Card</span>
+
+                        <div class="category-arrow" aria-hidden="true">↗</div>
+
+                    </a>
+
+
+                    <a href="shop.html?category=steam" class="category-card">
+
+                        <div class="category-icon steam-icon" aria-hidden="true">⚙️</div>
+
+                        <h3>Steam</h3>
+
+                        <span>Steam Wallet</span>
+
+                        <div class="category-arrow" aria-hidden="true">↗</div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCTS -->
+
+        <section class="featured section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-label">SÉLECTION CARDSKAD</span>
+
+                        <h2>Les incontournables</h2>
+
+                        <p>Découvrez une sélection de nos cartes cadeaux.</p>
+
+                    </div>
+
+                    <a href="shop.html" class="view-all">
+
+                        Voir tous les produits →
+
+                    </a>
+
+                </div>
+
+
+                <div class="product-grid" id="featured-products">
+
+                    <!-- Produits ajoutés avec JavaScript -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ADVANTAGES -->
+
+        <section class="advantages section">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+
+                    <div>
+
+                        <span class="section-label">POURQUOI CARDSKAD ?</span>
+
+                        <h2>Simple. Rapide. Digital.</h2>
+
+                        <p>Une expérience d'achat pensée pour vous.</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="advantages-grid">
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon" aria-hidden="true">⚡</div>
+
+                        <h3>Commande rapide</h3>
+
+                        <p>
+
+                            Choisissez votre carte et passez commande en quelques clics.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon" aria-hidden="true">🔒</div>
+
+                        <h3>Commande accompagnée</h3>
+
+                        <p>
+
+                            Échangez directement avec notre équipe pour finaliser votre achat.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon" aria-hidden="true">💬</div>
+
+                        <h3>Assistance WhatsApp</h3>
+
+                        <p>
+
+                            Contactez-nous facilement pour toute question concernant votre commande.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-banner" id="contact">
+
+            <div class="container contact-content">
+
+                <div>
+
+                    <span class="section-label">BESOIN D'AIDE ?</span>
+
+                    <h2>Une question ? Parlons-en.</h2>
+
+                    <p>Notre équipe est disponible sur WhatsApp pour vous accompagner.</p>
+
+                </div>
+
+                <a
+                    href="https://wa.me/24177441133"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-primary">
+
+                    Contacter CARDSKAD →
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="index.html" class="logo" aria-label="CARDSKAD - Accueil">
+
+                    CARD<span>SKAD</span><span class="logo-dot">.</span>
+
+                </a>
+
+                <p>Votre univers de cartes cadeaux numériques.</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Accueil</a>
+
+                <a href="shop.html">Boutique</a>
+
+                <a href="#categories">Catégories</a>
+
+                <a
+                    href="https://wa.me/24177441133"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            © 2026 CARDSKAD. Tous droits réservés.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

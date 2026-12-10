@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mon panier | CARDSKAD</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/checkout.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script src="js/products.js" defer></script>
+
+    <script src="js/cart.js" defer></script>
+
+    <script src="js/app.js" defer></script>
+
+    <script src="js/checkout.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+                CARD<span>SKAD</span><span class="logo-dot">.</span>
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="index.html">Accueil</a>
+
+                <a href="shop.html">Boutique</a>
+
+                <a href="index.html#categories">Catégories</a>
+
+                <a href="index.html#contact">Contact</a>
+
+            </nav>
+
+            <div class="nav-actions">
+
+                <a href="checkout.html" class="cart-button">
+
+                    🛒 Panier
+
+                    <span class="cart-count" id="cart-count">0</span>
+
+                </a>
+
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="checkout-hero">
+
+            <div class="container">
+
+                <span class="section-label">CARDSKAD CHECKOUT</span>
+
+                <h1>Finalisez votre <span>commande.</span></h1>
+
+                <p>Vérifiez vos articles avant de commander.</p>
+
+            </div>
+
+        </section>
+
+
+        <section class="checkout-section">
+
+            <div class="container checkout-layout">
+
+
+                <!-- PANIER -->
+
+                <div class="cart-panel">
+
+                    <div class="panel-heading">
+
+                        <div>
+
+                            <h2>Votre panier</h2>
+
+                            <p id="cart-items-count">0 article</p>
+
+                        </div>
+
+                        <a href="shop.html">← Continuer les achats</a>
+
+                    </div>
+
+
+                    <div id="cart-items">
+
+                    </div>
+
+
+                    <div id="empty-cart" class="empty-cart">
+
+                        <div>🛒</div>
+
+                        <h3>Votre panier est vide</h3>
+
+                        <p>Découvrez nos cartes cadeaux.</p>
+
+                        <a href="shop.html" class="btn-primary">
+
+                            Explorer la boutique →
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RÉSUMÉ -->
+
+                <aside class="order-panel">
+
+                    <h2>Résumé de la commande</h2>
+
+                    <div class="summary-line">
+
+                        <span>Sous-total</span>
+
+                        <strong id="subtotal">0 FCFA</strong>
+
+                    </div>
+
+                    <div class="summary-line">
+
+                        <span>Livraison</span>
+
+                        <strong>À confirmer</strong>
+
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-total">
+
+                        <span>Total estimé</span>
+
+                        <strong id="total">0 FCFA</strong>
+
+                    </div>
+
+
+                    <div class="customer-form">
+
+                        <h3>Vos informations</h3>
+
+                        <label for="customer-name">Votre nom</label>
+
+                        <input
+                            type="text"
+                            id="customer-name"
+                            placeholder="Entrez votre nom"
+                        >
+
+                        <label for="customer-phone">Votre numéro WhatsApp</label>
+
+                        <input
+                            type="tel"
+                            id="customer-phone"
+                            placeholder="+241..."
+                        >
+
+                    </div>
+
+
+                    <button id="whatsapp-order" class="whatsapp-button">
+
+                        <span>💬</span>
+
+                        Commander sur WhatsApp
+
+                    </button>
+
+
+                    <p class="secure-text">
+
+                        🔒 Votre commande sera transmise directement à notre équipe.
+
+                    </p>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+
+                <a href="index.html" class="logo">
+
+                    CARD<span>SKAD</span><span class="logo-dot">.</span>
+
+                </a>
+
+                <p>Votre univers de cartes cadeaux numériques.</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Accueil</a>
+
+                <a href="shop.html">Boutique</a>
+
+                <a href="https://wa.me/24177441133">WhatsApp</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            © 2026 CARDSKAD. Tous droits réservés.
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

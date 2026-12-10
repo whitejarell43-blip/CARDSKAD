@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09090D">
+
+    <meta name="description" content="Découvrez nos cartes cadeaux numériques CARDSKAD.">
+
+    <title>Produit | CARDSKAD</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                CARD<span>SKAD</span><i>.</i>
+            </a>
+
+            <nav class="nav-links">
+
+                <a href="index.html">Accueil</a>
+                <a href="shop.html">Boutique</a>
+                <a href="index.html#categories">Catégories</a>
+                <a href="index.html#contact">Contact</a>
+
+            </nav>
+
+            <a href="checkout.html" class="cart-button">
+                🛒 Panier
+                <span id="cart-count">0</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+            >
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- BREADCRUMB -->
+    <section class="product-breadcrumb">
+
+        <div class="container">
+
+            <a href="index.html">Accueil</a>
+            <span>/</span>
+            <a href="shop.html">Boutique</a>
+            <span>/</span>
+            <span id="breadcrumb-product">Produit</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCT DETAIL -->
+    <main class="product-page">
+
+        <div class="container">
+
+            <div id="product-content" class="product-layout">
+
+                <!-- PRODUCT VISUAL -->
+                <div class="product-visual">
+
+                    <div class="product-image-card" id="product-image-card">
+
+                        <span class="product-badge">
+                            CARDSKAD DIGITAL
+                        </span>
+
+                        <!-- REAL PRODUCT IMAGE -->
+                        <img
+                            id="product-image"
+                            class="product-card-image"
+                            src=""
+                            alt=""
+                            loading="eager"
+                            decoding="async"
+                            hidden
+                        >
+
+                        <!-- EMOJI FALLBACK -->
+                        <div class="product-emoji" id="product-emoji">
+                            🎮
+                        </div>
+
+                        <div class="product-image-info">
+
+                            <span>CARTE CADEAU</span>
+
+                            <h2 id="visual-product-name">
+                                CARDSKAD
+                            </h2>
+
+                            <p id="visual-product-value">
+                                10 €
+                            </p>
+
+                        </div>
+
+                        <div class="visual-decoration decoration-one"></div>
+                        <div class="visual-decoration decoration-two"></div>
+
+                    </div>
+
+
+                    <!-- SECURITY -->
+                    <div class="secure-note">
+
+                        <span>🔒</span>
+
+                        <div>
+
+                            <strong>Commande sécurisée</strong>
+
+                            <p>
+                                Confirmation de votre commande par WhatsApp.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT INFORMATION -->
+                <div class="product-information">
+
+                    <div
+                        class="product-category-label"
+                        id="product-category"
+                    >
+                        CARTE CADEAU
+                    </div>
+
+                    <h1 id="product-name">
+                        Chargement...
+                    </h1>
+
+                    <p
+                        class="product-description"
+                        id="product-description"
+                    >
+                        Découvrez cette carte cadeau numérique.
+                    </p>
+
+
+                    <!-- PRICE -->
+                    <div class="product-price-box">
+
+                        <div>
+
+                            <span class="price-label">
+                                Prix de vente
+                            </span>
+
+                            <div
+                                class="product-price"
+                                id="product-price"
+                            >
+                                0 FCFA
+                            </div>
+
+                        </div>
+
+                        <span class="price-status">
+                            Prix indicatif
+                        </span>
+
+                    </div>
+
+
+                    <!-- DENOMINATIONS -->
+                    <div class="denomination-section">
+
+                        <h3>Choisir une valeur</h3>
+
+                        <p class="section-description">
+                            Sélectionnez le montant de votre carte cadeau.
+                        </p>
+
+                        <div
+                            class="denomination-options"
+                            id="denomination-options"
+                        >
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMPATIBILITY -->
+                    <div class="compatibility-box">
+
+                        <div class="compatibility-icon">
+                            🌍
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Attention à la région de votre compte
+                            </strong>
+
+                            <p id="compatibility-text">
+                                Vérifiez toujours la compatibilité de votre carte avec votre compte avant de commander.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACTIONS -->
+                    <div class="product-actions">
+
+                        <button
+                            class="add-cart-button"
+                            id="add-cart-button"
+                            type="button"
+                        >
+                            🛒 Ajouter au panier
+                        </button>
+
+                        <a
+                            href="checkout.html"
+                            class="buy-now-button"
+                            id="buy-now-button"
+                        >
+                            Commander maintenant
+                        </a>
+
+                    </div>
+
+
+                    <!-- BENEFITS -->
+                    <div class="product-benefits">
+
+                        <div>
+                            <span>⚡</span>
+                            <p>Commande simple</p>
+                        </div>
+
+                        <div>
+                            <span>💬</span>
+                            <p>Assistance WhatsApp</p>
+                        </div>
+
+                        <div>
+                            <span>🎁</span>
+                            <p>Carte numérique</p>
+                        </div>
+
+                    </div>
+
+
+                    <p class="product-disclaimer">
+                        La commande est une demande de réservation. Le paiement et la livraison du code sont confirmés manuellement par notre équipe.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- RELATED PRODUCTS -->
+            <section class="related-products">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-tag">
+                            À DÉCOUVRIR
+                        </span>
+
+                        <h2>
+                            Vous pourriez aussi aimer
+                        </h2>
+
+                    </div>
+
+                    <a href="shop.html" class="see-all-link">
+                        Toute la boutique →
+                    </a>
+
+                </div>
+
+                <div
+                    class="related-grid"
+                    id="related-products"
+                >
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                CARD<span>SKAD</span><i>.</i>
+            </a>
+
+            <p>
+                Vos cartes cadeaux préférées, au même endroit.
+            </p>
+
+            <p class="footer-copyright">
+                © 2026 CARDSKAD. Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/product.js"></script>
+
+</body>
+
+</html>
